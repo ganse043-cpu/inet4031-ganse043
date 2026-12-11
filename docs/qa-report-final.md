@@ -35,4 +35,4 @@ I ran `bash capstone/data-science/run_pipeline.sh` from the repository root on m
 | Data quality and row counts | Pass. The analysis counts matched `data_quality.csv` with 12,000 total tickets and 11,982 closed tickets. |
 | Statistical check | Pass. The Mann–Whitney U test returned U = 5,140,907.5, p < 0.001. |
 | Staffing calculation | Pass. The four-week window contained 3,480 tickets. The busiest weekday hour was 11:00–12:00 UTC, with an average of 14.55 arrivals. |
-| Fresh VM rebuild | Pending. See the [rebuild gap log](../capstone/data-science/REBUILD-GAPS.md). |
+| Fresh VM rebuild | Pass on `inet4031rebuild` after the fixes in the [rebuild gap log](../capstone/data-science/REBUILD-GAPS.md). The backup restored successfully, `/health` returned `{"status":"ok"}`, and one pipeline run regenerated the outputs with 12,000 total tickets and 11,982 closed. |
