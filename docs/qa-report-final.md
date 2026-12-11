@@ -25,3 +25,14 @@ One run regenerated all three summary CSVs, all three PNG charts, and `statistic
 - PostgreSQL export and data quality checks passed. The analysis counted 12,000 tickets, including 11,982 closed tickets.
 - One run regenerated all three summary CSVs, all three PNG charts, and `statistical_check.md`.
 - The Mann–Whitney U test returned U = 5,140,907.5 (p < 0.001).
+
+## Week 13 Proof of Life
+
+I ran `bash capstone/data-science/run_pipeline.sh` from the repository root on my original Ubuntu VM. The command loaded and exported the synthetic PostgreSQL data, passed the data quality checks, and regenerated the three summary CSVs, three PNG charts, and statistical check.
+
+| Check | Result |
+|---|---|
+| Data quality and row counts | Pass. The analysis counts matched `data_quality.csv` with 12,000 total tickets and 11,982 closed tickets. |
+| Statistical check | Pass. The Mann–Whitney U test returned U = 5,140,907.5, p < 0.001. |
+| Staffing calculation | Pass. The four-week window contained 3,480 tickets. The busiest weekday hour was 11:00–12:00 UTC, with an average of 14.55 arrivals. |
+| Fresh VM rebuild | Pending. See the [rebuild gap log](../capstone/data-science/REBUILD-GAPS.md). |
