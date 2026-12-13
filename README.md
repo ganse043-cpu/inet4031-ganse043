@@ -19,3 +19,5 @@ bash capstone/data-science/run_pipeline.sh
 A successful run prints `QA passed` and confirms that the analysis counts match `data_quality.csv`, with **12,000 total tickets and 11,982 closed**. The CSVs, PNG charts, and statistical check are written to `capstone/data-science/output/`.
 
 See the [staffing report](capstone/data-science/report.md), [architecture](capstone/data-science/ARCHITECTURE.md), and [QA results](docs/qa-report-final.md).
+
+See the [control matrix](capstone/data-science/CONTROL-MATRIX.md) and [risk register](capstone/data-science/RISK-REGISTER.md). To collect read-only evidence on the deployed VM, run `bash capstone/data-science/collect_evidence.sh` from the repository root. The script prints the path to the dated report.
