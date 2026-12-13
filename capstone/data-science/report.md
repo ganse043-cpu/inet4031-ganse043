@@ -1,6 +1,5 @@
 # Harborlight Logistics Support Desk Staffing Report
 
-Prepared for Dana Okafor and Priya Nair
 
 ## What the analysis showed
 
